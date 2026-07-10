@@ -1,0 +1,171 @@
+{
+  "name": "Anamnese",
+  "type": "object",
+  "properties": {
+    "nome": {
+      "type": "string"
+    },
+    "data_nascimento": {
+      "type": "string"
+    },
+    "endereco": {
+      "type": "string"
+    },
+    "telefone": {
+      "type": "string"
+    },
+    "email": {
+      "type": "string"
+    },
+    "rg": {
+      "type": "string"
+    },
+    "tratamento_medico": {
+      "type": "string"
+    },
+    "tratamento_especifique": {
+      "type": "string"
+    },
+    "alergia": {
+      "type": "string"
+    },
+    "alergia_especifique": {
+      "type": "string"
+    },
+    "cirurgia_recente": {
+      "type": "string"
+    },
+    "cirurgia_especifique": {
+      "type": "string"
+    },
+    "diabetes": {
+      "type": "string"
+    },
+    "diabetes_tipo": {
+      "type": "string"
+    },
+    "diabetes_controlada": {
+      "type": "string"
+    },
+    "gestante": {
+      "type": "string"
+    },
+    "gestante_semanas": {
+      "type": "string"
+    },
+    "anemia": {
+      "type": "string"
+    },
+    "hipo_hipertensao": {
+      "type": "string"
+    },
+    "queloide": {
+      "type": "string"
+    },
+    "vitiligo": {
+      "type": "string"
+    },
+    "marcapasso": {
+      "type": "string"
+    },
+    "cardiopatia": {
+      "type": "string"
+    },
+    "convulsao_epilepsia": {
+      "type": "string"
+    },
+    "convulsao_especifique": {
+      "type": "string"
+    },
+    "uso_medicamento": {
+      "type": "string"
+    },
+    "medicamento_qual": {
+      "type": "string"
+    },
+    "disturbio_circulatorio": {
+      "type": "string"
+    },
+    "hemofilia": {
+      "type": "string"
+    },
+    "drogas_alcool": {
+      "type": "string"
+    },
+    "hepatite": {
+      "type": "string"
+    },
+    "problemas_pele": {
+      "type": "string"
+    },
+    "pele_especifique": {
+      "type": "string"
+    },
+    "fumante": {
+      "type": "string"
+    },
+    "pele_bronzeada": {
+      "type": "string"
+    },
+    "tipo_sanguineo": {
+      "type": "string"
+    },
+    "depressao_ansiedade": {
+      "type": "string"
+    },
+    "alimentou_24h": {
+      "type": "string"
+    },
+    "outro_problema": {
+      "type": "string"
+    },
+    "aceita_termos_pre": {
+      "type": "boolean"
+    },
+    "aceita_termos_pos": {
+      "type": "boolean"
+    },
+    "autoriza_imagem": {
+      "type": "boolean"
+    },
+    "assinatura_url": {
+      "type": "string"
+    },
+    "local_tatuagem": {
+      "type": "string"
+    },
+    "tipo_tatuagem": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "pendente",
+        "revisada"
+      ],
+      "default": "pendente"
+    }
+  },
+  "required": [
+    "nome",
+    "telefone"
+  ],
+  "rls": {
+    "create": {},
+    "read": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

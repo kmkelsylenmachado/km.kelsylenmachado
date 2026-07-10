@@ -1,0 +1,21 @@
+{
+  "name": "KM Kelsylen Machado — Tattoo & Arte",
+  "short_name": "KM Tattoo",
+  "description": "Portfólio de tatuagens, artes disponíveis e ateliê de peças autorais.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#C03101",
+  "icons": [
+    {
+      "src": "/images/star-symbol.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    },
+    {
+      "src": "/images/star-symbol.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml"
+    }
+  ]
+}

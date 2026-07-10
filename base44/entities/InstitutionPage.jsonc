@@ -1,0 +1,79 @@
+{
+  "name": "InstitutionPage",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "T\u00edtulo da p\u00e1gina"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "Subt\u00edtulo (opcional)"
+    },
+    "short_description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o curta exibida abaixo do t\u00edtulo"
+    },
+    "blocks_data": {
+      "type": "string",
+      "description": "JSON string com array de blocos [{title, text, description, image_urls}]"
+    },
+    "cover_image": {
+      "type": "string",
+      "description": "URL da imagem de capa (opcional)"
+    },
+    "button_text": {
+      "type": "string",
+      "description": "Texto do bot\u00e3o personalizado (opcional)"
+    },
+    "button_url": {
+      "type": "string",
+      "description": "URL do bot\u00e3o personalizado (opcional)"
+    },
+    "button_new_tab": {
+      "type": "boolean",
+      "default": true,
+      "description": "Abrir bot\u00e3o em nova aba"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "published",
+        "hidden"
+      ],
+      "default": "hidden",
+      "description": "Status da p\u00e1gina"
+    },
+    "menu_order": {
+      "type": "number",
+      "default": 0,
+      "description": "Ordem de exibi\u00e7\u00e3o no menu"
+    },
+    "slug": {
+      "type": "string",
+      "description": "Slug \u00fanico para URL (/pagina/:slug)"
+    }
+  },
+  "required": [
+    "title",
+    "slug"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

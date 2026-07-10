@@ -1,0 +1,58 @@
+{
+  "name": "CareContent",
+  "type": "object",
+  "properties": {
+    "section": {
+      "type": "string",
+      "enum": [
+        "pre",
+        "pos",
+        "direitos",
+        "informacoes"
+      ],
+      "description": "Se\u00e7\u00e3o do conte\u00fado"
+    },
+    "title": {
+      "type": "string",
+      "description": "T\u00edtulo"
+    },
+    "subtitle": {
+      "type": "string",
+      "description": "Subt\u00edtulo"
+    },
+    "content": {
+      "type": "string",
+      "description": "Conte\u00fado em texto"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "Imagem opcional"
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "title",
+    "section"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}

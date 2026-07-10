@@ -1,0 +1,61 @@
+{
+  "name": "AvailableArt",
+  "type": "object",
+  "properties": {
+    "title": {
+      "type": "string",
+      "description": "T\u00edtulo da arte"
+    },
+    "description": {
+      "type": "string",
+      "description": "Descri\u00e7\u00e3o da arte"
+    },
+    "price": {
+      "type": "number",
+      "description": "Valor em reais"
+    },
+    "image_url": {
+      "type": "string",
+      "description": "URL da imagem"
+    },
+    "category": {
+      "type": "string",
+      "description": "Categoria"
+    },
+    "available": {
+      "type": "boolean",
+      "default": true,
+      "description": "Dispon\u00edvel para reserva"
+    },
+    "featured": {
+      "type": "boolean",
+      "default": false,
+      "description": "Destaque na p\u00e1gina inicial"
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "title"
+  ],
+  "rls": {
+    "create": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "read": {},
+    "update": {
+      "user_condition": {
+        "role": "admin"
+      }
+    },
+    "delete": {
+      "user_condition": {
+        "role": "admin"
+      }
+    }
+  }
+}
